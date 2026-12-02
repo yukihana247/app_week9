@@ -129,7 +129,7 @@ SupabaseのRow Level Security（RLS）とRPC内の所有者チェックを利用
 
 ## アプリの改善案
 
-[アプリの改善案_Googleスプレッドシート](URL)
+[アプリの改善案_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1fg221tKfXcuKwB6JxytAMoFrm1FyZSEn4n0XYPyjATE/edit?usp=sharing)
 
 ### 今後の改善候補
 
